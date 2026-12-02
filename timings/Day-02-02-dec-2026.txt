@@ -1,4 +1,4 @@
-Todays Work ::
+Todays Work :
 
 2:30 Hour - Attended Morning Lecture
 1 Hour - Practiced creating and connecting EC2.

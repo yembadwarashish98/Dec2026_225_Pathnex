@@ -33,7 +33,7 @@ resource "aws_instance" "PathnexEC2" {
  }
 }
 
-# Kubernetes — Deployment with 2 Replicas
+## Kubernetes — Deployment with 2 Replicas
 apiVersion: apps/v1
 kind: Deployment
 metadata:

@@ -1,4 +1,4 @@
-Today's Work ::
+Today's Work :
 
 40 minutes - Attended morning lecture on Roadmap to become a DevOps Engineer
 2 Hours - Watched the youtube video 'GitHub to Ec2 in 20 min' by Pathnex
