@@ -1,0 +1,7 @@
+Today's Work :
+
+2:30 hour - Attended morning session
+2 hour - study of softlink, hardlink and also practiced commands like cat, head, tail. Also practiced file permission command chmod, and some file compression command like gzip,zip.
+2 hour - watched previous batch linux video
+1 hour - coding practice.
+30 minute - attended evening session.
