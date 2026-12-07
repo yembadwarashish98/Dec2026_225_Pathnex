@@ -1,7 +1,0 @@
-Today's work :
-3:30 Hours - Attended morning lecture on Git.
-1.5 Hours - Study of Git.
-1 Hour - Revised everything till date.
-2 Hours - watched previous batch video on aws.
-1 Hour - Coding practice.
-30 min - Attended evening session.
