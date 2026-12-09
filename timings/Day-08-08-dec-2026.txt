@@ -1,0 +1,7 @@
+Today's work :
+
+3 Hours - Attended morning AWS Lecture
+1.5 Hours - Study of AWS services (IAM, VPC, S3, Session Manager, Route 53, CloudTrail) that we learned today.
+2 Hours - Practiced AWS services
+1.5 Hours - coding practice.
+30 min - Attended evening lecture.
